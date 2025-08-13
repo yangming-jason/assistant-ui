@@ -1,5 +1,11 @@
 # assistant-stream
 
+## 0.2.19
+
+### Patch Changes
+
+- 5eee5b3: fix: if tool calls have no argsText, assume empty object instead of crashing
+
 ## 0.2.18
 
 ### Patch Changes

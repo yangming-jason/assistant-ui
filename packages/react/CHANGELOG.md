@@ -1,5 +1,14 @@
 # @assistant-ui/react
 
+## 0.10.26
+
+### Patch Changes
+
+- 84b354f: fix: remove double onAddToolResult call in ExternalStoreThreadRuntimeCore
+- 5eee5b3: fix: if tool calls have no argsText, assume empty object instead of crashing
+- Updated dependencies [5eee5b3]
+  - assistant-stream@0.2.19
+
 ## 0.10.25
 
 ### Patch Changes

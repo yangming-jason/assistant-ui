@@ -1,5 +1,15 @@
 # @assistant-ui/react-syntax-highlighter
 
+## 0.10.8
+
+### Patch Changes
+
+- 7a931a7: fix: moduleResolution node support
+- Updated dependencies [84b354f]
+- Updated dependencies [5eee5b3]
+  - @assistant-ui/react@0.10.26
+  - @assistant-ui/react-markdown@0.10.6
+
 ## 0.10.7
 
 ### Patch Changes
